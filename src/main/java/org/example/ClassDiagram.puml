@@ -1,0 +1,23 @@
+@startuml
+'https://plantuml.com/class-diagram
+
+package org.example {
+
+    package singleton {
+
+        class Parametros {
+            - static final Parametros instance
+            - String nomePetshop
+            - String funcionarioLogado
+
+            + {static} Parametros getInstance()
+            + String getNomePetshop()
+            + void setNomePetshop(String nomePetshop)
+            + String getFuncionarioLogado()
+            + void setFuncionarioLogado(String funcionarioLogado)
+        }
+
+    }
+
+}
+@enduml
